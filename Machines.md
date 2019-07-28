@@ -1,7 +1,7 @@
 # Directory:
 * [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin)  
 * [Blender](https://github.com/RedCocoon/RedPlantation/wiki/Machines#blender)  
-* [Brewing_Barrel](https://github.com/RedCocoon/RedPlantation/wiki/Machines#brewing-barrel)   
+* [Brewing Barrel](https://github.com/RedCocoon/RedPlantation/wiki/Machines#brewing-barrel)   
 * [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board)  
 * [Crusher](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crusher)  
 * [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill)  
