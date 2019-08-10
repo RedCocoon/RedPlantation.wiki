@@ -14,5 +14,6 @@ To get the plants, there is 3 method.
 4. ???: Might be some easter egg, might be added by other datapacks, who knows?
 
 # Gossypium
+![Gossypium](https://imgur.com/5TolQqF)
 To Obtain Seeds: Break Grass with Golden Hoe   
 Drops: Cotton and Gossypium Seeds
