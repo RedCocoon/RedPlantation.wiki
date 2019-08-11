@@ -4,9 +4,19 @@
 * [Bread Loaf](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#bread-loaf)
 * [Crispy Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#crispy-bacon)
 * [Cooked Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#cooked-bacon)
+* [Choco Milk](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#choco-milk)
 * [Cured Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#cured-bacon)
-* [Dough](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough)
+* [Dark Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dark-chocolate)
+* [Dough](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dough)
+* [Milk Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-chocolate)
+* [Milk with Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-with-chocolate)
+* [Pie Crust](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pie-crust)
+* [Pumpkin Pie](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie)
+* [Pumpkin Pie Filling](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie-filling)
+* [Pumpkin Pie Slice](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie-slice)
 * [Raw Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-bacon)
+* [Raw Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate)
+* [White Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#white-chocolate)
 
 
 # Bacon Sandwich
@@ -38,4 +48,33 @@ Put [Flour](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#flour) o
 
 **Dough (Pie)**
 Put a [Dough (ball)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a wooden bowl onto it. 
- 
+
+# Pie Crust
+Throw [Dough (Pie)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill) and wait.
+
+# Pumpkin Pie Filling
+Throw an egg, a pumpkin 1 item of sugar and 1 item of [Salt](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#salt) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), put a bowl in the item frame, fill the basin with water and wait.
+
+# Pumpkin Pie
+Put a [Pie Crust](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pie-crust) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a bowl of [Pumpkin Pie Filling](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie-filling) onto it. 
+
+# Pumpkin Pie Slice
+Put a [Pumpkin Pie](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw an axe onto it.
+
+# Raw Chocolate
+Put 8 [Roasted Cocoa](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#roasted-cocoa) with a wooden bowl into a [Blender](https://github.com/RedCocoon/RedPlantation/wiki/Machines#blender) and blend them.
+
+# Dark Chocolate
+Put an [Unfired Brick Mold](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#unfired-brick-mold) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a bowl of [Raw Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate) onto it. 
+
+# Milk Chocolate
+Put a [Dark Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dark-chocolate) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a bucket of milk onto it. 
+
+# White Chocolate
+Put a [Dark Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dark-chocolate) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a white dye onto it. 
+
+# Milk with Chocolate
+Put a bucket of milk on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a [Milk Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-chocolate) onto it. 
+
+# Choco Milk
+Throw [Milk with Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-with-chocolate) on a [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill) and wait.
