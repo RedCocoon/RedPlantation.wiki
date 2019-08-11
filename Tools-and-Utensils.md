@@ -1,8 +1,9 @@
 You will find all tools and utensils here.
 
 # Tools and Utensils List
-* [Unfired Brick Mold](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#unfired-brick-mold)
 * [Brick Mold](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#brick-mold)
+* [Unfired Brick Mold](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#unfired-brick-mold)
+
 
 # Unfired Brick Mold
 Put a clay ball into the item frame of a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a brick onto it.
