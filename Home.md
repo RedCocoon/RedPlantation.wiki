@@ -4,14 +4,12 @@ You will find every recipe here.
 
 # Shokunomicon
 
-**Plants**
-* [Plants](https://github.com/RedCocoon/RedPlantation/wiki/Plant)
+**[Plants](https://github.com/RedCocoon/RedPlantation/wiki/Plant)**
 * [Planting Guide](https://github.com/RedCocoon/RedPlantation/wiki/Plant#planting-guide)
 * [Seeds Gathering](https://github.com/RedCocoon/RedPlantation/wiki/Plant#seeds-gathering)
 * [Gossypium](https://github.com/RedCocoon/RedPlantation/wiki/Plant#gossypium)
 
-**Machines**
-* [Machines](https://github.com/RedCocoon/RedPlantation/wiki/Machines) 
+**[Machines](https://github.com/RedCocoon/RedPlantation/wiki/Machines)**
 * [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin)  
 * [Blender](https://github.com/RedCocoon/RedPlantation/wiki/Machines#blender)  
 * [Brewing Barrel](https://github.com/RedCocoon/RedPlantation/wiki/Machines#brewing-barrel)   
@@ -19,7 +17,7 @@ You will find every recipe here.
 * [Crusher](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crusher)  
 * [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill)
 
-**Ingredients**
+**[Ingredients](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients)**
 * [Salt](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#salt)
 * [Flour](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#flour)
 * [Cocoa Fruit](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#cocoa-fruit)
@@ -27,6 +25,6 @@ You will find every recipe here.
 * [Fermented Cocoa](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#fermented-cocoa)
 * [Roasted Cocoa](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#roasted-cocoa)
 
-**Tools and Utensils**
+**[Tools-and-Utensils](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils)**
 * [Unfired Brick Mold](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#unfired-brick-mold)
 * [Brick Mold](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#brick-mold)
