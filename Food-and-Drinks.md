@@ -9,14 +9,12 @@
 * [Cured Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#cured-bacon)
 * [Dark Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dark-chocolate)
 * [Dough](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dough)
-* [Egg Liquid](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#egg-liquid)
 * [Fried Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#fried-egg)
 * [Hard Boiled Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#hard-boiled-egg)
-* [Koji](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#koji)
 * [Milk Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-chocolate)
 * [Milk with Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-with-chocolate)
 * [Pie Crust](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pie-crust)
-* [Poached-egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#poached-egg)
+* [Poached Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#poached-egg)
 * [Pork Ribs](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pork-ribs)
 * [Pumpkin Pie](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie)
 * [Pumpkin Pie Filling](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie-filling)
@@ -25,7 +23,6 @@
 * [Raw Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate)
 * [Raw Noodles](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-noodles)
 * [Soft Boiled Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#soft-boiled-egg)
-* [Soy Sauce](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#soy-sauce)
 * [Tonkotsu Broth](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#tonkotsu-broth)
 * [Tonkotsu Ramen](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#tonkotsu-ramen)
 * [White Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#white-chocolate)
@@ -114,3 +111,6 @@ Put a [Tonkotsu Broth](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-
 
 # Poached Egg
 Throw a [Egg Liquid](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#egg-liquid) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), fill the basin with water and wait.
+
+# Fried Egg
+Throw [Egg Liquid](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#egg-liquid) on a [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill) and wait.
