@@ -27,3 +27,17 @@ To get Fermented Cocoa, simply put 8 [Cocoa Beans](https://github.com/RedCocoon/
 # Roasted Cocoa
 To get Roasted Cocoa, simply throw the [Fermented Cocoa](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#fermented-cocoa) onto a [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill).
 
+# Koji
+Throw 8 Wheat, 8 [Soybean](https://github.com/RedCocoon/RedPlantation/wiki/Plant#soybean) and 1 item of [Salt](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#salt) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), put a glass bottle in the item frame, fill the basin with water and wait.
+
+# Soy Sauce
+Put [Koji](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#koji) into [Brewing Barrel](https://github.com/RedCocoon/RedPlantation/wiki/Machines#brewing-barrel) and wait.
+
+# Soybean
+Crush [Soybean](https://github.com/RedCocoon/RedPlantation/wiki/Plant#soybean) with a [Crusher](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crusher).
+
+# Egg Liquid
+Crush an Egg with a [Crusher](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crusher).
+
+# Chopped Green Onion
+Put a [Green Onion](https://github.com/RedCocoon/RedPlantation/wiki/Plant#green-onion) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw an iron axe onto it.
