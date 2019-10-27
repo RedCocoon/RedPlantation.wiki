@@ -9,11 +9,24 @@ To plant anything in Red Plantation, you will need to put the seeds or saplings 
 # Seeds Gathering
 To get the plants, there is 3 method.   
 1. Breaking Grass: Breaking Grass using Golden Hoe will occasionally give you some seeds.   
-2. Crossbreeding: [Not Implemented Yet] Plant a cropstick in an item frame under tilted dirt and plant other plants adjacent to the cropstick and wait.
-3. Harvesting: Obviously.. You will get more seeds of the same type when you harvest the crops.
-4. ???: Might be some easter egg, might be added by other datapacks, who knows?
+2. Crop Breeding: [Not Implemented Yet] Plant a cropstick in an item frame under tilted dirt and plant other plants adjacent to the cropstick and wait.
+3. Crossbreeding: Put an item frame on tiled dirt or dirt and plant another plant on the tiled dirt/dirt and wait for it to grow. 
+4. Harvesting: Obviously.. You will get more seeds of the same type when you harvest the crops.
+5. ???: Might be some easter egg, might be added by other datapacks, who knows?
 
 # Gossypium
 ![Gossypium](https://imgur.com/5TolQqF)
-To Obtain Seeds: Break Grass with Golden Hoe   
+To Obtain Seeds: Break Grass with Golden Hoe.    
 Drops: Cotton and Gossypium Seeds
+
+# Lettuce
+To Obtain Seeds: (Crossbreeding) Put Kelp into item frame and plant Wheat.   
+Drops: Lettuce and Lettuce Seeds
+
+# Soybean
+To Obtain Seeds: Break Grass with Golden Hoe.   
+Drops: Soybean Fruit
+
+# Green Onion
+To Obtain Seeds: (Crossbreeding) Put Lettuce Seeds into item frame and plant Bamboo.   
+Drops: Green Onion and Green Onion Seeds
