@@ -4,13 +4,13 @@ You will find every recipe here.
 
 # Shokunomicon
 
-**[Plants](https://github.com/RedCocoon/RedPlantation/wiki/Plant)**
-* [Planting Guide](https://github.com/RedCocoon/RedPlantation/wiki/Plant#planting-guide)
-* [Seeds Gathering](https://github.com/RedCocoon/RedPlantation/wiki/Plant#seeds-gathering)
-* [Gossypium](https://github.com/RedCocoon/RedPlantation/wiki/Plant#gossypium)
-* [Green Onion](https://github.com/RedCocoon/RedPlantation/wiki/Plant#green-onion)
-* [Lettuce](https://github.com/RedCocoon/RedPlantation/wiki/Plant#lettuce)
-* [Soybean](https://github.com/RedCocoon/RedPlantation/wiki/Plant#soybean)
+**[Plants](https://github.com/RedCocoon/RedPlantation/wiki/Plants)**
+* [Planting Guide](https://github.com/RedCocoon/RedPlantation/wiki/Plants#planting-guide)
+* [Seeds Gathering](https://github.com/RedCocoon/RedPlantation/wiki/Plants#seeds-gathering)
+* [Gossypium](https://github.com/RedCocoon/RedPlantation/wiki/Plants#gossypium)
+* [Green Onion](https://github.com/RedCocoon/RedPlantation/wiki/Plants#green-onion)
+* [Lettuce](https://github.com/RedCocoon/RedPlantation/wiki/Plants#lettuce)
+* [Soybean](https://github.com/RedCocoon/RedPlantation/wiki/Plants#soybean)
 
 **[Machines](https://github.com/RedCocoon/RedPlantation/wiki/Machines)**
 * [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin)  
