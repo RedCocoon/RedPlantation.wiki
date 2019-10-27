@@ -4,18 +4,30 @@
 * [Bread Loaf](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#bread-loaf)
 * [Crispy Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#crispy-bacon)
 * [Cooked Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#cooked-bacon)
+* [Cooked Noodles](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#cooked-noodles)
 * [Choco Milk](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#choco-milk)
 * [Cured Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#cured-bacon)
 * [Dark Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dark-chocolate)
 * [Dough](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dough)
+* [Egg Liquid](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#egg-liquid)
+* [Fried Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#fried-egg)
+* [Hard Boiled Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#hard-boiled-egg)
+* [Koji](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#koji)
 * [Milk Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-chocolate)
 * [Milk with Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-with-chocolate)
 * [Pie Crust](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pie-crust)
+* [Poached-egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#poached-egg)
+* [Pork Ribs](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pork-ribs)
 * [Pumpkin Pie](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie)
 * [Pumpkin Pie Filling](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie-filling)
 * [Pumpkin Pie Slice](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie-slice)
 * [Raw Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-bacon)
 * [Raw Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate)
+* [Raw Noodles](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-noodles)
+* [Soft Boiled Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#soft-boiled-egg)
+* [Soy Sauce](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#soy-sauce)
+* [Tonkotsu Broth](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#tonkotsu-broth)
+* [Tonkotsu Ramen](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#tonkotsu-ramen)
 * [White Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#white-chocolate)
 
 
@@ -49,6 +61,9 @@ Put [Flour](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#flour) o
 **Dough (Pie)**
 Put a [Dough (ball)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a wooden bowl onto it. 
 
+**Dough (Sheet)**
+Put a [Dough (ball)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a stick onto it. 
+
 # Pie Crust
 Throw [Dough (Pie)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill) and wait.
 
@@ -78,3 +93,24 @@ Put a bucket of milk on a [Crafting Board](https://github.com/RedCocoon/RedPlant
 
 # Choco Milk
 Throw [Milk with Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-with-chocolate) on a [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill) and wait.
+
+# Raw Noodles
+Put a [Dough (Sheet)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dough) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw an iron axe onto it.
+
+# Cooked Noodles
+Throw [Raw Noodles](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-noodles) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), fill the basin with water and wait.
+
+# Soft Boiled Egg
+Throw an Egg into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), fill the basin with water and wait.
+
+# Hard Boiled Egg
+Throw a [Soft Boiled Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#soft-boiled-egg) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), fill the basin with water and wait.
+
+# Tonkotsu Broth
+Throw 2 [Pork Ribs](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#pork-ribs), 4 [Green Onion](https://github.com/RedCocoon/RedPlantation/wiki/Plant#green-onion), 1 [Soy Sauce](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#soy-sauce) and 1 item of [Salt](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#salt) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), put a glass bottle in the item frame, fill the basin with water and wait.
+
+# Tonkotsu Ramen
+Put a [Tonkotsu Broth](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#tonkotsu-broth) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and in order, throw 1 serving of Cooked Noodles, 1 Cooked Porkchop, 1 Dried Kelp, 1 [Soft Boiled Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#soft-boiled-egg) and 1 [Chopped Green Onion](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#chopped-green-onion) onto it.
+
+# Poached Egg
+Throw a [Egg Liquid](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#egg-liquid) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), fill the basin with water and wait.
