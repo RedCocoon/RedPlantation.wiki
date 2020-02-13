@@ -16,7 +16,9 @@
 * [Hard Boiled Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#hard-boiled-egg)
 * [Milk Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-chocolate)
 * [Milk with Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#milk-with-chocolate)
+* [Minced Meat](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#minced-meat)
 * [Pie Crust](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pie-crust)
+* [Pig Intestine](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pig-intestine)
 * [Poached Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#poached-egg)
 * [Pork Ribs](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pork-ribs)
 * [Pumpkin Pie](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie)
@@ -27,6 +29,7 @@
 * [Raw Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate)
 * [Raw Chocolate Pierogi](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate-pierogi)
 * [Raw Noodles](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-noodles)
+* [Sausages](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#sausages)
 * [Sharp Candy Cane](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#sharp-candy-cane)
 * [Soft Boiled Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#soft-boiled-egg)
 * [Tonkotsu Broth](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#tonkotsu-broth)
@@ -132,3 +135,12 @@ Grown from [Candy Cane (Plant)](https://github.com/RedCocoon/RedPlantation/wiki/
 
 # Sharp Candy Cane
 [Candy Cane](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#candy-cane) will turn into Sharp Candy Cane when eaten.
+
+# Minced Meat
+Usable Meat: Beef, Chicken, Pork, Rabbit and Mutton
+Put 1 meat into a [Blender](https://github.com/RedCocoon/RedPlantation/wiki/Machines#blender) and blend.
+
+# Pig Intestine
+Drops from pig when killed with [Butcher's Axe](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#butchers-axe).
+# Sausages
+Put a [Pig Intestine](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pig-intestine) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw 2 [Minced Meat](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#minced-meat) onto it.
