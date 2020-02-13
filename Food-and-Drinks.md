@@ -1,11 +1,14 @@
 # Index
 * [Bacon Sandwich](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#bacon-sandwich)
+* [Berry Pierogi](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#berry-pierogi)
 * [Bread Slices](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#bread-slices)
 * [Bread Loaf](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#bread-loaf)
+* [Candy Cane](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#candy-cane)
 * [Crispy Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#crispy-bacon)
 * [Cooked Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#cooked-bacon)
 * [Cooked Noodles](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#cooked-noodles)
 * [Choco Milk](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#choco-milk)
+* [Chocolate Pierogi](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#chocolate-pierogi)
 * [Cured Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#cured-bacon)
 * [Dark Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dark-chocolate)
 * [Dough](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dough)
@@ -20,8 +23,11 @@
 * [Pumpkin Pie Filling](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie-filling)
 * [Pumpkin Pie Slice](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pumpkin-pie-slice)
 * [Raw Bacon](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-bacon)
+* [Raw Berry Pierogi](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-berry-pierogi)
 * [Raw Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate)
+* [Raw Chocolate Pierogi](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate-pierogi)
 * [Raw Noodles](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-noodles)
+* [Sharp Candy Cane](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#sharp-candy-cane)
 * [Soft Boiled Egg](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#soft-boiled-egg)
 * [Tonkotsu Broth](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#tonkotsu-broth)
 * [Tonkotsu Ramen](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#tonkotsu-ramen)
@@ -60,6 +66,12 @@ Put a [Dough (ball)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Dr
 
 **Dough (Sheet)**
 Put a [Dough (ball)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a stick onto it. 
+
+**Dough (Small) (Ball)**
+Put a [Dough (ball)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw an iron axe onto it. 
+
+**Dough (Small) (Flat)**
+Put a [Dough (Small) (Ball)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a stick onto it. 
 
 # Pie Crust
 Throw [Dough (Pie)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill) and wait.
@@ -114,3 +126,9 @@ Throw a [Egg Liquid](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients
 
 # Fried Egg
 Throw [Egg Liquid](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#egg-liquid) on a [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill) and wait.
+
+# Candy Cane
+Grown from [Candy Cane (Plant)](https://github.com/RedCocoon/RedPlantation/wiki/Plants#candy-cane).
+
+# Sharp Candy Cane
+[Candy Cane](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#candy-cane) will turn into Sharp Candy Cane when eaten.
