@@ -2,6 +2,10 @@
 * [Planting Guide](https://github.com/RedCocoon/RedPlantation/wiki/Plant#planting-guide)
 * [Seeds Gathering](https://github.com/RedCocoon/RedPlantation/wiki/Plant#seeds-gathering)
 * [Gossypium](https://github.com/RedCocoon/RedPlantation/wiki/Plant#gossypium)
+* [Lettuce](https://github.com/RedCocoon/RedPlantation/wiki/Plant#lettuce)
+* [Soybean](https://github.com/RedCocoon/RedPlantation/wiki/Plant#soybean)
+* [Green Onion](https://github.com/RedCocoon/RedPlantation/wiki/Plant#green-onion)
+* [Candy Cane](https://github.com/RedCocoon/RedPlantation/wiki/Plant#candy-cane)
 
 # Planting Guide
 To plant anything in Red Plantation, you will need to put the seeds or saplings in an item frame on tilted dirt (farmland). No water needed.
@@ -30,3 +34,7 @@ Drops: Soybean Fruit
 # Green Onion
 To Obtain Seeds: (Crossbreeding) Put Lettuce Seeds into item frame and plant Bamboo.   
 Drops: Green Onion and Green Onion Seeds
+
+# Candy Cane
+Seed: [Fake Candy Cane](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#fake-candy-cane)
+Drops: Fake Candy Canes and Candy Canes
