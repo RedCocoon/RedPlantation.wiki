@@ -142,5 +142,6 @@ Put 1 meat into a [Blender](https://github.com/RedCocoon/RedPlantation/wiki/Mach
 
 # Pig Intestine
 Drops from pig when killed with [Butcher's Axe](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#butchers-axe).
+
 # Sausages
 Put a [Pig Intestine](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pig-intestine) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw 2 [Minced Meat](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#minced-meat) onto it.
