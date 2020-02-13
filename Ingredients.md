@@ -1,12 +1,15 @@
 You will find an assortment of ingredients here, from salt to pepper to chili.
 
 # Ingredients List
+* [Chopped Green Onion](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#chopped-green-onion)
 * [Cocoa Beans](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#cocoa-beans)
 * [Cocoa Fruit](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#cocoa-fruit)
+* [Egg Liquid](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#egg-liquid)
 * [Fermented Cocoa](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#fermented-cocoa)
 * [Flour](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#flour)
 * [Roasted Cocoa](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#roasted-cocoa)
 * [Salt](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#salt)
+* [Koji](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#koji)
 
 
 # Salt
@@ -28,13 +31,13 @@ To get Fermented Cocoa, simply put 8 [Cocoa Beans](https://github.com/RedCocoon/
 To get Roasted Cocoa, simply throw the [Fermented Cocoa](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#fermented-cocoa) onto a [Grill](https://github.com/RedCocoon/RedPlantation/wiki/Machines#grill).
 
 # Koji
-Throw 8 Wheat, 8 [Soybean](https://github.com/RedCocoon/RedPlantation/wiki/Plant#soybean) and 1 item of [Salt](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#salt) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), put a glass bottle in the item frame, fill the basin with water and wait.
+Throw 8 Wheat, 8 [Soybean](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#soybean) and 1 item of [Salt](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#salt) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), put a glass bottle in the item frame, fill the basin with water and wait.
 
 # Soy Sauce
 Put [Koji](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#koji) into [Brewing Barrel](https://github.com/RedCocoon/RedPlantation/wiki/Machines#brewing-barrel) and wait.
 
 # Soybean
-Crush [Soybean](https://github.com/RedCocoon/RedPlantation/wiki/Plant#soybean) with a [Crusher](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crusher).
+Crush [Soybean Fruit](https://github.com/RedCocoon/RedPlantation/wiki/Plant#soybean) with a [Crusher](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crusher).
 
 # Egg Liquid
 Crush an Egg with a [Crusher](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crusher).
