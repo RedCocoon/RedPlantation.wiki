@@ -92,7 +92,7 @@ Put a [Pumpkin Pie](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Dri
 Put 8 [Roasted Cocoa](https://github.com/RedCocoon/RedPlantation/wiki/Ingredients#roasted-cocoa) with a wooden bowl into a [Blender](https://github.com/RedCocoon/RedPlantation/wiki/Machines#blender) and blend them.
 
 # Dark Chocolate
-Put an [Unfired Brick Mold](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#unfired-brick-mold) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a bowl of [Raw Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate) onto it. 
+Put a [Brick Mold](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#brick-mold) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a bowl of [Raw Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate) onto it. 
 
 # Milk Chocolate
 Put a [Dark Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dark-chocolate) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a bucket of milk onto it. 
