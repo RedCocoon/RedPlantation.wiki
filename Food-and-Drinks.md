@@ -145,3 +145,15 @@ Drops from pig when killed with [Butcher's Axe](https://github.com/RedCocoon/Red
 
 # Sausages
 Put a [Pig Intestine](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#pig-intestine) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw 2 [Minced Meat](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#minced-meat) onto it.
+
+# Raw Berry Pierogi
+Put a [Dough (Small) (Flat)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw 2 sweet berries onto it.
+
+# Raw Chocolate Pierogi
+Put a [Dough (Small) (Flat)](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#Dough) on a [Crafting Board](https://github.com/RedCocoon/RedPlantation/wiki/Machines#crafting-board) and throw a [Dark Chocolate](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#dark-chocolate) onto it.
+
+# Berry Pierogi
+Throw [Raw Berry Pierogi](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-berry-pierogi) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), fill the basin with water and wait.
+
+# Chocolate Pierogi
+Throw [Raw Chocolate Pierogi](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate-pierogi) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), fill the basin with water and wait.
