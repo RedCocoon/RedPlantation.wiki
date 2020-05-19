@@ -157,3 +157,9 @@ Throw [Raw Berry Pierogi](https://github.com/RedCocoon/RedPlantation/wiki/Food-a
 
 # Chocolate Pierogi
 Throw [Raw Chocolate Pierogi](https://github.com/RedCocoon/RedPlantation/wiki/Food-and-Drinks#raw-chocolate-pierogi) into a [Basin](https://github.com/RedCocoon/RedPlantation/wiki/Machines#basin), fill the basin with water and wait.
+
+# Pork Rib
+Kill a pig with [Butcher's Axe](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#butchers-axe) (percentage chance).
+
+# Pig Intestine
+Kill a pig with [Butcher's Axe](https://github.com/RedCocoon/RedPlantation/wiki/Tools-and-Utensils#butchers-axe) (percentage chance).
